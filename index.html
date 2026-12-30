@@ -90,6 +90,9 @@ header.site{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.97);ba
 .hero .est::before,.hero .est::after{content:"—";margin:0 14px;color:#9a9a9a}
 .hero h1{font-size:clamp(54px,9.5vw,128px)}
 .hero h1 .ital{font-style:italic;font-weight:500}
+.hero-rating{display:inline-block;margin-top:24px;padding:9px 18px;background:rgba(0,0,0,.45);border:1px solid rgba(255,255,255,.35);color:#fff;font-size:14px;font-weight:500;text-decoration:none}
+.hero-rating:hover{background:rgba(0,0,0,.7)}
+.hero-rating span{color:#ffc94d}
 .hero p.lede{margin:26px auto 38px;font-size:17px;color:#e9e9e9;max-width:520px}
 .hero .ctas{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
 .hero .btn.ghost{color:#fff;box-shadow:inset 0 0 0 1px #fff}
@@ -153,14 +156,17 @@ a.fave:hover .name{color:var(--red)}
 .gal-grid img{width:100%;aspect-ratio:1/1;object-fit:cover}
 
 /* reviews */
-.reviews-sec{background:var(--white)}
-.rev-grid{display:grid;gap:36px;max-width:1000px;margin:0 auto}
-@media(min-width:800px){.rev-grid{grid-template-columns:repeat(3,1fr)}}
+.reviews-sec{background:var(--white);padding:64px 0;border-bottom:1px solid var(--line);scroll-margin-top:72px}
+.reviews-sec .sec-head{margin-bottom:36px}
+.rev-grid{display:grid;grid-auto-flow:column;grid-auto-columns:84%;gap:20px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:16px}
+.rev-grid .rev{scroll-snap-align:start;border:1px solid var(--line);padding:28px 22px}
+@media(min-width:640px){.rev-grid{grid-auto-columns:46%}}
+@media(min-width:900px){.rev-grid{grid-auto-columns:calc((100% - 60px)/3.25)}}
 .rev{text-align:center;padding:0 10px}
 .rev .stars{color:var(--red);letter-spacing:.3em;font-size:13px;margin-bottom:16px}
 .rev p{font-family:'Cormorant Garamond',serif;font-size:21px;font-weight:500;font-style:italic;line-height:1.45}
 .rev .who{font-size:10.5px;font-weight:600;text-transform:uppercase;letter-spacing:.24em;color:var(--gray);margin-top:16px;font-style:normal;font-family:'Public Sans',sans-serif}
-.rev-meta{text-align:center;margin-top:46px;font-size:12px;color:var(--gray);letter-spacing:.06em}
+.rev-meta{text-align:center;margin-top:24px;font-size:13px;color:var(--gray);letter-spacing:.06em}
 
 /* catering */
 .cater{background:var(--black);color:#fff}
@@ -253,12 +259,57 @@ footer{background:var(--black);color:#fff;padding:70px 0 0;margin-top:0}
   <div class="inner">
     <p class="est">Liberty Avenue · Est. 1967</p>
     <h1>Tommy's <span class="ital">Pizza</span></h1>
+    <a class="hero-rating" href="#reviews"><span aria-hidden="true">★</span> <b>4.5</b> on Google · 600+ reviews</a>
     <p class="lede">Three generations of hand-tossed New York pies, Sicilian squares, heroes and wings — made fresh in South Richmond Hill every day.</p>
     <div class="ctas">
       <a class="btn" href="https://www.toasttab.com/local/order/tommys-pizzeria-11711-liberty-avenue" target="_blank" rel="noopener">Order Online</a>
       <a class="btn ghost" href="/menu">Explore the Menu</a>
     </div>
     <p class="promo">Dine In · Takeout · Delivery · Catering</p>
+  </div>
+</section>
+
+<section id="reviews" class="reviews-sec">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">4.5 ★ on Google · 600+ Reviews</span>
+      <h2>What Queens <span class="ital">Says</span></h2>
+      <div class="rule"></div>
+    </div>
+    <div class="rev-grid" tabindex="0" role="region" aria-label="Customer reviews, scroll sideways for more">
+      <div class="rev">
+        <div class="stars" role="img" aria-label="5 out of 5 stars">★★★★★</div>
+        <p>“Our family has been in the neighborhood for 30+ years. It's a pleasure to have traditional places like Tommy's still around. Food is always excellent and fresh.”</p>
+        <span class="who">Rico NYC · Google review</span>
+      </div>
+      <div class="rev">
+        <div class="stars" role="img" aria-label="5 out of 5 stars">★★★★★</div>
+        <p>“Been coming here for decades now. Pizza always slaps and the staff feels like family.”</p>
+        <span class="who">Anjie P. · Google review</span>
+      </div>
+      <div class="rev">
+        <div class="stars" role="img" aria-label="5 out of 5 stars">★★★★★</div>
+        <p>“Best pizza, my childhood spot and THE BEST PASTA OH MY GOSH!!”</p>
+        <span class="who">Delicia C. · Google review</span>
+      </div>
+      <div class="rev">
+        <div class="stars" role="img" aria-label="5 out of 5 stars">★★★★★</div>
+        <p>“Hands down 10/10 service and Exceptional Hospitality and I might add the pizza itself was amazing.”</p>
+        <span class="who">Rico A. · Google review</span>
+      </div>
+      <div class="rev">
+        <div class="stars" role="img" aria-label="5 out of 5 stars">★★★★★</div>
+        <p>“Good food, good company, good service; especially the ones that go that extra mile”</p>
+        <span class="who">Reginald S. · Google review</span>
+      </div>
+      <div class="rev">
+        <div class="stars" role="img" aria-label="5 out of 5 stars">★★★★★</div>
+        <p>“Been going to and ordering from Tommy’s Pizza for years!”</p>
+        <span class="who">Randy B. · Google review</span>
+      </div>
+    </div>
+    <!-- GOHIGHLEVEL REVIEW WIDGET: paste the embed code on the next line -->
+    <p class="rev-meta"><a href="https://maps.google.com/maps?cid=18251385226161328170" target="_blank" rel="noopener">Read all our reviews on Google</a></p>
   </div>
 </section>
 
@@ -354,34 +405,6 @@ footer{background:var(--black);color:#fff;padding:70px 0 0;margin-top:0}
     <img src="tommys-pizza-seafood-linguine-queens.jpg" alt="Seafood linguine at Tommy's Pizza, Queens NY" loading="lazy">
   </div>
 </div>
-
-<section id="reviews" class="reviews-sec">
-  <div class="wrap">
-    <div class="sec-head">
-      <span class="eyebrow">From the Neighborhood</span>
-      <h2>What Queens <span class="ital">Says</span></h2>
-      <div class="rule"></div>
-    </div>
-    <div class="rev-grid">
-      <div class="rev">
-        <div class="stars">★★★★★</div>
-        <p>One of the best real Italian pizza shops in Queens.</p>
-        <span class="who">Verified Customer</span>
-      </div>
-      <div class="rev">
-        <div class="stars">★★★★★</div>
-        <p>Ordering since I was a kid — consistently great, my go-to spot.</p>
-        <span class="who">Verified Customer</span>
-      </div>
-      <div class="rev">
-        <div class="stars">★★★★★</div>
-        <p>Been coming here for decades. Absolutely delicious.</p>
-        <span class="who">Verified Customer</span>
-      </div>
-    </div>
-    <p class="rev-meta">4.6 ★ from 200+ ratings</p>
-  </div>
-</section>
 
 <section id="catering" class="cater">
   <div class="wrap">
