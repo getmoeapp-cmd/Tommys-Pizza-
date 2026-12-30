@@ -197,6 +197,18 @@ footer a{color:#e3e3e3}
 .sms-desk{display:none}
 @media(min-width:920px),(hover:hover) and (pointer:fine){.sms-link{display:none}.sms-desk{display:inline}}
 @media(max-width:919px){.hero .ctas .btn{flex:1 1 auto;text-align:center;padding:12px 14px;letter-spacing:.14em}.hero .ctas{margin-top:12px}#ctas-top > a.btn:first-child{display:none}}
+/* reviews */
+.reviews-sec{background:var(--paper);border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:72px 0;margin-top:56px;scroll-margin-top:140px}
+.reviews-sec + .quote2{margin-top:0;background:var(--white);border-top:0}
+.reviews-sec .sec-head{text-align:center;margin-bottom:38px}
+.reviews-sec .sec-head .eyebrow{display:block;margin-bottom:16px}
+.reviews-sec .sec-head h2{font-size:clamp(32px,4.5vw,46px)}
+.reviews-sec .sec-head h2 .ital{font-style:italic;font-weight:500}
+.reviews-sec .sec-head .rule{width:48px;height:1px;background:var(--black);margin:22px auto 0}
+.reviews-sec .rev-widget{max-width:1100px;margin:0 auto;min-height:320px}
+.reviews-sec .rev-meta{text-align:center;margin-top:32px;font-size:12px;color:var(--gray);letter-spacing:.06em}
+.reviews-sec .rev-meta a{color:var(--red);text-decoration:underline}
+@media(max-width:600px){.reviews-sec{padding:52px 0;margin-top:40px}.reviews-sec .rev-meta{margin-top:24px}}
 </style>
 <script>
 /* Pass the page's ad/UTM params into the GHL form iframe (hidden fields utm_*, form_source, form_gclid read ?source= / ?gclid=). */
@@ -312,6 +324,20 @@ if(!o.get('source'))o.set('source','catering-page');f.src=f.getAttribute('data-b
       <p>20 large pies · 100 wings · 2 full pasta trays · 1 hero platter · 3 large salads · cannoli tray</p>
     </div>
   </div>
+  </div>
+</section>
+
+<section id="reviews" class="reviews-sec">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">From the Neighborhood</span>
+      <h2>What Queens <span class="ital">Says</span></h2>
+      <div class="rule"></div>
+    </div>
+    <div class="rev-widget">
+      <script type='text/javascript' src='https://reputationhub.site/reputation/assets/review-widget.js'></script><iframe class='lc_reviews_widget' src='https://reputationhub.site/reputation/widgets/review_widget/0nFlrEdZ6HyXgG4kAj4l' frameborder='0' scrolling='no' style='min-width: 100%; width: 100%;'></iframe>
+    </div>
+    <p class="rev-meta"><a href="https://g.page/r/CSqQKMgp8kn9EBM/review" target="_blank" rel="noopener">Leave us a Google review</a></p>
   </div>
 </section>
 
